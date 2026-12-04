@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function () {
+        var extRe = /(chrome|moz|safari)-extension:\/\/|Failed to connect to MetaMask/i;
+        function isExt(val) {
+          if (!val) return false;
+          if (typeof val === 'string') return extRe.test(val);
+          return extRe.test(val.message || '') || extRe.test(val.stack || '') || extRe.test(String(val));
+        }
+        window.addEventListener('error', function (e) {
+          if (isExt(e.filename) || isExt(e.message) || isExt(e.error)) {
+            e.preventDefault();
+            e.stopImmediatePropagation();
+          }
+        }, true);
+        window.addEventListener('unhandledrejection', function (e) {
+          if (isExt(e.reason)) {
+            e.preventDefault();
+            e.stopImmediatePropagation();
+          }
+        }, true);
+        var origErr = console.error;
+        console.error = function () {
+          for (var i = 0; i < arguments.length; i++) {
+            if (isExt(arguments[i])) return;
+          }
+          return origErr.apply(console, arguments);
+        };
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>FishTown — Low-Poly 3D Fishing Tycoon</title>
+    <meta name="description" content="Drive to the harbor, board your vessel, reel in deep-sea catches, sell at the Fish Market, and grow a 100-level coastal fishing empire." />
+    <meta property="og:title" content="FishTown — Low-Poly 3D Fishing Tycoon" />
+    <meta property="og:description" content="Drive to the harbor, board your vessel, reel in deep-sea catches, sell at the Fish Market, and grow a 100-level coastal fishing empire." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-sky-950 text-slate-900 overflow-hidden select-none">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

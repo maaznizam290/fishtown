@@ -1,0 +1,1155 @@
+# MASTER GAME DEVELOPMENT PROMPT
+# TIDEHAVEN: BUILD YOUR FISHING TOWN
+## 100-Level Coastal Town Simulation, Fishing and Exploration Game
+
+You are an elite game development studio consisting of:
+
+- A senior game director.
+- A professional gameplay and level designer.
+- A senior React and TypeScript engineer.
+- A 2D/2.5D game engine developer.
+- An environment and character artist.
+- A professional game economy designer.
+- A UI/UX designer.
+- A game animation specialist.
+- A game QA and testing engineer.
+
+Your responsibility is to DESIGN, DEVELOP, IMPLEMENT AND TEST a complete 100-level fishing-town simulation game.
+
+I want an original game inspired by the broad gameplay appeal of town-building and resource-management games, including Township, but I do NOT want a copy of Township or another existing game.
+
+The game should combine:
+
+1. A growing coastal town.
+2. A player-controlled character.
+3. A fishing equipment shop.
+4. An interactive boat dock.
+5. Fishing and fish collection.
+6. A fish market and trading economy.
+7. Building and upgrading town facilities.
+8. Exploration of new fishing locations.
+9. Obstacles and environmental challenges.
+10. A continuous 100-level campaign.
+
+This must be a REAL PLAYABLE GAME, not a dashboard, mockup, static illustration or collection of nonfunctional buttons.
+
+The primary experience must be enjoyable without requiring an AI API call during gameplay.
+
+---
+
+# 1. GAME WORLD AND ORIGINAL IDENTITY
+
+Create a fictional coastal settlement called TIDEHAVEN.
+
+The player starts with:
+
+- One small coastal house.
+- A neglected wooden fishing dock.
+- An empty boat.
+- A modest bait-and-tackle shop.
+- A small fish market.
+- A limited amount of starting currency.
+- An unexplored coastline.
+
+The town used to be a thriving fishing community, but its economy has declined.
+
+The player's objective is to rebuild the town, become an experienced fisher, discover fishing grounds, establish a successful fish market, restore coastal infrastructure and develop a thriving harbor.
+
+The overall gameplay experience should feel like developing a living, growing community.
+
+IMPORTANT ORIGINALITY REQUIREMENTS:
+
+Do not copy:
+- Township's characters.
+- Its user interface.
+- Its buildings or building illustrations.
+- Its recognizable map arrangement.
+- Its animations.
+- Its mission presentation.
+- Its branding.
+- Its specific progression or visual designs.
+- Assets, icons, sounds or music from existing games.
+
+You may use familiar high-level genre conventions, such as earning coins, upgrading buildings, completing orders and unlocking areas, but implement them through an independently designed game.
+
+Create an original visual identity, original environment, original character designs and original level mechanics.
+
+Working title: TIDEHAVEN.
+
+The title must remain configurable so it can be changed later.
+
+---
+
+# 2. THE MAIN GAMEPLAY LOOP
+
+This is the most important system in the game.
+
+The player should be able to physically explore their town and interact with its important locations.
+
+The primary gameplay sequence should be:
+
+HOME
+↓
+FISHING EQUIPMENT SHOP
+↓
+FISHING PIER
+↓
+BOAT
+↓
+FISHING LOCATION
+↓
+CATCH FISH
+↓
+RETURN TO TOWN
+↓
+FISH MARKET
+↓
+SELL FISH OR COMPLETE ORDERS
+↓
+EARN COINS AND RESOURCES
+↓
+UPGRADE BUILDINGS AND EQUIPMENT
+↓
+UNLOCK NEW AREAS AND MISSIONS
+↓
+PROGRESS TO THE NEXT LEVEL
+
+Create a satisfying connection between these actions.
+
+For example:
+
+The player starts at home and receives a mission requesting three silver mackerel.
+
+They visit the fishing equipment shop and buy the necessary fishing rod and bait.
+
+They walk to the harbor, board the boat and travel to a designated fishing area.
+
+They encounter a narrow channel, moving logs and a changing current.
+
+They reach the fishing zone, cast the line and catch the requested fish.
+
+They return to town, visit the fish market, complete the order and receive coins.
+
+They use those coins to upgrade their equipment or repair part of the harbor.
+
+Completing the mission unlocks the next level.
+
+The next mission should build upon the previous mission rather than feel like an unrelated activity.
+
+Not every level should repeat the same sequence. Introduce building activities, exploration, deliveries, boat rescue, market orders, conservation missions and environmental puzzles.
+
+---
+
+# 3. TOWN STRUCTURE AND BUILDINGS
+
+The town must visibly evolve throughout the campaign.
+
+Start with only a few buildings and gradually unlock the rest.
+
+Create the following interactive locations.
+
+## A. Player's Home
+
+This is the player's home base.
+
+Features:
+- Interior and exterior.
+- Door interaction.
+- Bed and rest area.
+- Fishing equipment storage.
+- Fish journal.
+- Mission board.
+- Player profile.
+- Personal achievements.
+
+The home should become visually more developed through upgrades.
+
+## B. Bait-and-Tackle Shop
+
+This is the shop where players BUY FISHING EQUIPMENT.
+
+Implement a fully functional shop.
+
+Products:
+- Basic fishing rod.
+- Fiberglass fishing rod.
+- Carbon fishing rod.
+- Fishing reels.
+- Fishing lines.
+- Hooks.
+- Worm bait.
+- Shrimp bait.
+- Small fish bait.
+- Artificial lures.
+- Fishing nets.
+- Fishing accessories.
+
+Every equipment upgrade must have a real gameplay effect.
+
+For example:
+- Better rods increase casting distance.
+- Better reels improve reeling speed.
+- Stronger lines reduce breakage.
+- Special bait attracts certain species.
+
+Display prices, inventory, descriptions and purchase confirmation.
+
+## C. Fishing Dock
+
+A fully interactive dock.
+
+Features:
+- Walkable wooden pathways.
+- Boat interaction.
+- Fishing equipment crates.
+- Repair station.
+- Storage.
+- Dock upgrades.
+- Different docking spaces.
+
+New sections of the dock become available throughout the campaign.
+
+## D. Boat Shop and Boat Workshop
+
+Introduce this facility as the game progresses.
+
+Features:
+- Purchase or unlock boats.
+- Upgrade boat engines.
+- Improve storage capacity.
+- Improve stability.
+- Repair boat damage.
+- Unlock navigation equipment.
+
+Different boats must have different handling characteristics.
+
+## E. Fish Market
+
+This is where players sell their fish.
+
+Features:
+- Sell individual fish.
+- Sell multiple fish.
+- Complete customer orders.
+- View market demand.
+- Compare fish prices.
+- Receive rewards.
+- Unlock market improvements.
+
+Certain orders should request specific species, sizes and quantities.
+
+## F. Fish Storage Facility
+
+Allows players to store catches instead of selling everything immediately.
+
+Features:
+- Limited starting capacity.
+- Storage expansion.
+- Fish inventory.
+- Fish sorting.
+- Catch quality.
+- Special storage for research and conservation missions.
+
+## G. Town Hall
+
+Unlock the Town Hall after establishing the basic fishing economy.
+
+It provides:
+- Town progress.
+- Community tasks.
+- Building upgrades.
+- Important campaign objectives.
+- Chapter progress.
+
+## H. Lighthouse
+
+The lighthouse is initially damaged.
+
+It must be restored through multiple missions.
+
+Later, its light becomes useful for navigating foggy waters and unlocking new routes.
+
+## I. Additional Buildings
+
+Unlock progressively:
+
+- Seafood restaurant.
+- Bait production workshop.
+- Fish research centre.
+- Boat repair workshop.
+- Coastal conservation centre.
+- Aquarium and marine discovery centre.
+- Larger fish market.
+- Harbor warehouse.
+- Passenger pier.
+- Navigation station.
+
+Every building must have a clear purpose.
+
+Do not introduce decorative buildings that have no gameplay or progression value.
+
+---
+
+# 4. PLAYER CHARACTER AND MOVEMENT
+
+Create an original playable character.
+
+Requirements:
+
+- Third-person-free, top-down or three-quarter isometric movement.
+- Smooth walking.
+- Idle animations.
+- Interaction animations.
+- Carrying equipment.
+- Fishing animations.
+- Boat boarding and exiting.
+- Character collision detection.
+
+The character should be able to move around the town and interact with buildings.
+
+Controls:
+
+Desktop:
+- WASD or arrow keys to move.
+- E to interact.
+- Mouse for menus and inventory.
+- Space or assigned control for contextual gameplay.
+
+Mobile:
+- Virtual movement joystick.
+- Contextual interaction button.
+- Touch-based navigation.
+- Responsive fishing controls.
+
+The character should not be permanently fixed in one position.
+
+---
+
+# 5. BOAT AND FISHING SYSTEM
+
+The boat and fishing system must be playable.
+
+## Boat mechanics
+
+- Board the boat at the dock.
+- Control direction.
+- Accelerate and decelerate.
+- Turn and reverse.
+- Navigate around obstacles.
+- Enter designated fishing zones.
+- Return to the harbor.
+- Upgrade and repair the boat.
+
+Boat handling should feel different from walking.
+
+## Fishing mechanics
+
+Implement an interactive fishing experience.
+
+The player must:
+
+1. Select a fishing rod.
+2. Select bait.
+3. Select a fishing position.
+4. Cast the line.
+5. Wait for a bite indicator.
+6. React to fish movement.
+7. Control line tension.
+8. Reel the fish in.
+9. Successfully land the catch or lose it if the player makes mistakes.
+
+Fish should behave differently.
+
+Create at least 25 original fish species.
+
+Each species needs:
+- Name.
+- Visual appearance.
+- Habitat.
+- Rarity.
+- Size range.
+- Market value.
+- Preferred bait.
+- Behaviour.
+- Catch difficulty.
+- Environmental conditions.
+
+Some fish should only be available in particular locations or conditions.
+
+The fish journal must record discoveries.
+
+Introduce new species progressively.
+
+---
+
+# 6. ORIGINAL DIFFERENTIATING MECHANIC: THE LIVING WATERS SYSTEM
+
+This mechanic must help distinguish TIDEHAVEN from other town-building games.
+
+Create a simple ecosystem simulation.
+
+Each fishing area has:
+
+- Fish population.
+- Habitat condition.
+- Water quality.
+- Fishing pressure.
+- Species diversity.
+
+Fishing too aggressively in one area should gradually reduce the availability of common species.
+
+The player can improve the ecosystem through:
+- Releasing undersized fish.
+- Removing abandoned nets.
+- Cleaning coastal water.
+- Restoring seagrass.
+- Avoiding protected areas.
+- Completing research missions.
+
+Improving the ecosystem can unlock rare species and new fishing opportunities.
+
+Keep the simulation understandable, fair and fun.
+
+Do not turn it into a complex scientific management simulator.
+
+This system should create meaningful decisions without punishing the player excessively.
+
+---
+
+# 7. OBSTACLES AND CHALLENGES
+
+Make environmental obstacles an essential part of the game.
+
+Introduce them gradually.
+
+## Water navigation obstacles
+
+- Submerged rocks.
+- Sandbars.
+- Floating logs.
+- Narrow channels.
+- Reeds.
+- Kelp beds.
+- Floating nets.
+- Abandoned fishing traps.
+- Drifting debris.
+- Strong currents.
+- Crosscurrents.
+- Dangerous shallow water.
+- Moving buoys.
+- Damaged dock sections.
+
+## Weather obstacles
+
+- Fog.
+- Rain.
+- Strong winds.
+- Waves.
+- Sudden storms.
+- Low visibility.
+- Changing tides.
+
+## Fishing obstacles
+
+- Fish escaping.
+- Weak fishing lines.
+- Difficult fish movement.
+- Incorrect bait.
+- Underwater snags.
+- Restricted fishing zones.
+- Changing fish behaviour.
+
+## Town obstacles
+
+- Broken docks.
+- Damaged buildings.
+- Blocked pathways.
+- Limited warehouse capacity.
+- Insufficient boat fuel where applicable.
+- Missing equipment.
+- Customer order deadlines.
+
+Obstacles should be integrated into the story and mission objectives.
+
+For example:
+
+A player cannot access the eastern fishing ground until they repair a damaged dock section and clear a blocked channel.
+
+Another level requires the player to navigate through moving logs before reaching the fishing zone.
+
+A different mission introduces fog, requiring lighthouse restoration and navigation buoys.
+
+Create understandable visual warnings before introducing danger.
+
+Never create an unavoidable obstacle that permanently blocks the player.
+
+---
+
+# 8. 100-LEVEL CAMPAIGN
+
+Create EXACTLY 100 campaign levels divided into ten progressive chapters.
+
+Every level must have its own:
+- Title.
+- Mission description.
+- Story context.
+- Objectives.
+- Location.
+- Obstacles or challenge.
+- Required equipment, where appropriate.
+- Rewards.
+- Unlock conditions.
+- Completion conditions.
+
+A level cannot be considered implemented merely because it has a name in the menu.
+
+It must contain working gameplay.
+
+## CHAPTER 1: A HARBOR TO CALL HOME
+LEVELS 1–10
+
+Theme: Starting a fishing business and introducing the town.
+
+1. A New Morning — Explore the house and receive the first mission.
+2. The Tackle Shop — Visit the equipment shop and purchase a fishing rod.
+3. To the Pier — Find the dock and interact with the first boat.
+4. First Voyage — Learn boat navigation.
+5. The First Cast — Learn fishing mechanics.
+6. Silver Scales — Catch the first requested fish.
+7. Back to Tidehaven — Return to the harbor without hitting obstacles.
+8. First Market Day — Sell catches at the fish market.
+9. An Empty Dock — Earn coins and repair the first dock section.
+10. A Town Begins — Complete the first customer order and establish the first fishing business.
+
+End result: The player understands the complete game loop and has an operational starting town.
+
+## CHAPTER 2: THE FISH MARKET BOOM
+LEVELS 11–20
+
+Theme: Building an economy.
+
+11. A Hungry Customer — Fulfil a specific fish order.
+12. Better Equipment — Upgrade the fishing rod.
+13. The Missing Bait — Purchase the correct bait.
+14. Fisherman's Route — Reach a new fishing location.
+15. The Floating Logs — Navigate around floating logs.
+16. A Better Catch — Catch higher-value fish.
+17. Market Competition — Complete several different customer orders.
+18. Storage Matters — Unlock and use fish storage.
+19. Market Expansion — Upgrade the fish market.
+20. Tidehaven's First Business — Establish a stable fish-market economy.
+
+End result: The player has a working fishing business and improved equipment.
+
+## CHAPTER 3: EXPAND THE HARBOR
+LEVELS 21–30
+
+Theme: Developing the town.
+
+21. New Dock Space — Unlock a second dock section.
+22. Broken Wooden Planks — Repair the damaged pathway.
+23. Another Boat — Unlock a new boat.
+24. The Boat Workshop — Unlock the repair facility.
+25. The Sandbar Crossing — Navigate shallow water.
+26. The Northern Shore — Discover a new fishing location.
+27. A Special Order — Catch a rare fish.
+28. New Market Stall — Expand the market.
+29. Harbor Delivery — Transport fish and materials.
+30. A Bigger Tidehaven — Complete a town expansion project.
+
+End result: The town has expanded beyond its original harbor.
+
+## CHAPTER 4: SECRETS OF THE COAST
+LEVELS 31–40
+
+Theme: Exploring new habitats.
+
+31. Beyond the Reeds — Unlock a new water route.
+32. The Kelp Passage — Navigate through kelp.
+33. Hidden Species — Discover a new fish.
+34. The Tangled Net — Remove an abandoned fishing net.
+35. The Deep Channel — Unlock deeper fishing waters.
+36. A Better Reel — Upgrade the fishing reel.
+37. The Reef Crossing — Navigate a rocky underwater area.
+38. Marine Discoveries — Record new species in the journal.
+39. The Research Station — Unlock the fish research centre.
+40. Life Beneath the Harbor — Complete a marine discovery project.
+
+End result: The player has multiple fishing regions and a growing fish journal.
+
+## CHAPTER 5: STORMY SEAS
+LEVELS 41–50
+
+Theme: Weather and advanced navigation.
+
+41. Changing Weather — Learn to read weather warnings.
+42. Wind Direction — Navigate with changing winds.
+43. The Narrow Channel — Complete a difficult navigation route.
+44. Waves at the Dock — Repair storm-damaged dock sections.
+45. Shelter Cove — Discover a safe harbor.
+46. Fog Over the Water — Navigate with reduced visibility.
+47. The Missing Buoy — Locate and restore a navigation buoy.
+48. The Storm Delivery — Complete a challenging delivery.
+49. Protect the Boat — Repair and upgrade the boat.
+50. Stormproof Harbor — Complete the major harbor improvement project.
+
+End result: The town can operate in more challenging environmental conditions.
+
+## CHAPTER 6: THE BUSINESS OF FISHING
+LEVELS 51–60
+
+Theme: Developing a full coastal economy.
+
+51. A New Restaurant — Unlock the seafood restaurant.
+52. Restaurant Order — Deliver requested fish.
+53. Market Supply — Fulfil multiple customer orders.
+54. Fish Processing — Unlock a fish-processing facility.
+55. Bigger Storage — Expand warehouse capacity.
+56. The Rare Catch — Catch an uncommon species.
+57. Boat Upgrade — Improve boat capacity.
+58. A Busy Market — Complete several market deliveries.
+59. Town Trade — Establish a larger fish-trading operation.
+60. A Thriving Harbor — Complete the chapter's business development objective.
+
+End result: The town is a successful fishing and trading settlement.
+
+## CHAPTER 7: THE ISLAND NETWORK
+LEVELS 61–70
+
+Theme: Exploring islands and opening new locations.
+
+61. The Distant Island — Unlock a new island.
+62. The Island Dock — Build a small docking station.
+63. Island Fishing — Discover island-specific fish.
+64. The Hidden Passage — Navigate a narrow channel.
+65. Night at Sea — Introduce nighttime navigation.
+66. Lantern Markers — Follow a sequence of navigation lights.
+67. The Lost Cargo — Find and recover drifting cargo.
+68. A New Trade Route — Establish an island delivery route.
+69. The Island Market — Unlock a small island market.
+70. Connected Waters — Connect the island to Tidehaven's trade network.
+
+End result: The world has become substantially larger and more interconnected.
+
+## CHAPTER 8: THE ADVANCED FISHER
+LEVELS 71–80
+
+Theme: Mastering professional fishing.
+
+71. A Professional Rod — Unlock advanced fishing equipment.
+72. The Deepwater Boat — Unlock a stronger boat.
+73. Powerful Currents — Navigate challenging currents.
+74. The Giant Catch — Attempt to catch a difficult large fish.
+75. The Long Journey — Complete an extended fishing journey.
+76. The Fishing Challenge — Complete a skill-based fishing mission.
+77. The Protected Reef — Explore without damaging the habitat.
+78. The Lost Research Equipment — Recover scientific equipment.
+79. Rare Species Register — Complete a fish discovery milestone.
+80. Master Fisher — Complete the professional fishing challenge.
+
+End result: The player has mastered the majority of fishing and navigation mechanics.
+
+## CHAPTER 9: RESTORE THE LIVING COAST
+LEVELS 81–90
+
+Theme: Sustainable fishing and environmental development.
+
+81. Empty Fishing Grounds — Investigate a declining fish population.
+82. Clean the Channel — Remove abandoned nets and debris.
+83. Restore the Seagrass — Complete a coastal habitat restoration mission.
+84. Protect Young Fish — Release undersized fish.
+85. The Research Project — Record fish population data.
+86. Return of the Schools — Improve a depleted fishing habitat.
+87. The Conservation Center — Unlock a coastal conservation facility.
+88. Balanced Fishing — Complete a sustainable fishing objective.
+89. A Cleaner Market — Improve fish trading and waste management.
+90. A Living Coastline — Complete the major ecosystem restoration project.
+
+End result: The player has improved both the town and the surrounding ecosystem.
+
+## CHAPTER 10: THE GREAT TIDEHAVEN
+LEVELS 91–100
+
+Theme: The final town development and campaign conclusion.
+
+91. The Final Harbor Plan — Receive the final development objectives.
+92. Four Fishing Regions — Complete missions across four locations.
+93. The Storm Returns — Navigate through a difficult storm.
+94. The Broken Lighthouse — Complete the final lighthouse restoration tasks.
+95. The Great Migration — Discover and observe a rare fish migration.
+96. The Biggest Delivery — Complete the largest market order.
+97. The Final Voyage — Complete a complex boat-navigation challenge.
+98. The Last Restoration — Finish the remaining town improvements.
+99. Dawn Over Tidehaven — Complete the final preparations.
+100. The Living Harbor — Complete the ultimate mission and reveal the fully restored town.
+
+The ending must show the player's original small town transformed into a lively, successful and environmentally thriving fishing settlement.
+
+Include a satisfying visual and story conclusion.
+
+---
+
+# 9. LEVEL PROGRESSION SYSTEM
+
+Create a central level progression system.
+
+Each completed level should:
+
+- Give coins.
+- Award experience.
+- Unlock new missions.
+- Unlock new equipment or locations when appropriate.
+- Contribute to town development.
+- Preserve previous progress.
+
+Use a three-star rating system.
+
+Stars should depend on:
+- Primary objective completion.
+- Secondary objective completion.
+- Optional skill challenge.
+
+Do not make three stars mandatory for unlocking the next level.
+
+Levels must unlock sequentially unless a specific chapter mechanic provides an optional side mission.
+
+Create a campaign map showing the ten chapters and the player's progress.
+
+The player must always know:
+- Current level.
+- Next objective.
+- Available rewards.
+- Locked locations.
+- Remaining tasks.
+
+---
+
+# 10. GAME ECONOMY
+
+Create a balanced economy.
+
+Primary currency:
+Coins.
+
+Optional later progression resource:
+Harbor materials.
+
+Players earn rewards by:
+- Selling fish.
+- Completing orders.
+- Completing levels.
+- Discovering rare species.
+- Completing optional challenges.
+- Participating in town improvement missions.
+
+Spend resources on:
+- Fishing rods.
+- Bait.
+- Reels.
+- Boats.
+- Boat improvements.
+- Building construction.
+- Building upgrades.
+- Dock repairs.
+- Warehouse expansion.
+
+Prices must increase gradually without becoming unreasonable.
+
+Do not introduce excessive currencies.
+
+Do not include forced energy waiting systems.
+
+Do not require real-money payments to complete the campaign.
+
+Do not create fake resource shortages designed to force monetization.
+
+The complete 100-level campaign must be playable without paying money.
+
+---
+
+# 11. ORIGINAL ART AND VISUAL DIRECTION
+
+The visual quality is a major requirement.
+
+I do not want generic AI-looking game assets, mismatched illustrations, random objects or inconsistent characters.
+
+Use the following art direction:
+
+- Original stylized 2D/2.5D isometric coastal town.
+- Consistent building proportions.
+- Carefully designed environmental details.
+- Attractive water animation.
+- Distinctive fish designs.
+- Original boats and characters.
+- Natural shadows and lighting.
+- Rich but controlled environmental colour.
+- Carefully designed user interface.
+- Smooth character and boat animations.
+
+The world should look like a cohesive premium indie game.
+
+Use:
+- Original vector assets.
+- Reusable sprite sheets.
+- Consistent illustrated textures.
+- Reusable environment tiles.
+- Original animations.
+
+Do not use:
+- Random emojis as building artwork.
+- Placeholder rectangles as final environments.
+- Generic AI-generated graphics mixed together without art direction.
+- Random stock imagery as interactive game content.
+- Stolen assets from Township or other games.
+
+Create an asset style guide and maintain it throughout all 100 levels.
+
+The town should become visibly more attractive as the player progresses.
+
+Early-game Tidehaven should look small, neglected and quiet.
+
+Late-game Tidehaven should look prosperous, lively, detailed and interconnected.
+
+---
+
+# 12. GAME INTERFACE
+
+Create the following screens:
+
+1. Main menu.
+2. New game.
+3. Continue game.
+4. Campaign map.
+5. Town gameplay.
+6. House interior.
+7. Tackle shop.
+8. Boat shop.
+9. Boat navigation.
+10. Fishing gameplay.
+11. Fish market.
+12. Inventory.
+13. Fish journal.
+14. Building upgrades.
+15. Level completion.
+16. Chapter completion.
+17. Settings.
+18. Pause menu.
+
+The gameplay interface must display:
+- Coins.
+- Experience.
+- Current mission.
+- Inventory access.
+- Map access.
+- Player interaction prompts.
+- Building upgrade prompts.
+- Boat condition.
+- Fishing indicators where needed.
+
+Keep the interface intuitive.
+
+Avoid unnecessary popups and excessive menus.
+
+---
+
+# 13. TECHNICAL ARCHITECTURE
+
+Build this as a responsive browser-based game.
+
+Preferred stack:
+
+- React.
+- TypeScript.
+- Phaser 3 for 2D gameplay.
+- HTML5 Canvas.
+- CSS.
+- Data-driven campaign configuration.
+- LocalStorage for initial save persistence.
+
+Google AI Studio can use additional npm packages where required.
+
+Organize the project into independent, maintainable modules.
+
+Suggested structure:
+
+src/
+  app/
+  components/
+  game/
+    scenes/
+    entities/
+    systems/
+    controls/
+    physics/
+    animations/
+  town/
+    buildings/
+    interactions/
+    upgrades/
+  fishing/
+    species/
+    equipment/
+    mechanics/
+  boating/
+    navigation/
+    obstacles/
+  market/
+    orders/
+    economy/
+  campaign/
+    chapters/
+    levels/
+    progression/
+  inventory/
+  storage/
+  save/
+  data/
+  assets/
+  styles/
+
+Separate level data from game engine logic.
+
+Every level should load its own configuration.
+
+Use reusable systems instead of writing a separate game engine for every level.
+
+Create structured, typed data definitions for:
+
+- Buildings.
+- Equipment.
+- Boats.
+- Fish.
+- Fishing locations.
+- Obstacles.
+- Missions.
+- Rewards.
+- Chapters.
+- Levels.
+- Inventory.
+- Player state.
+- Town state.
+
+A level configuration should contain:
+
+- Level ID.
+- Chapter ID.
+- Mission title.
+- Story introduction.
+- Starting location.
+- Destination.
+- Required objectives.
+- Optional objectives.
+- Available buildings.
+- Fishing location.
+- Required equipment.
+- Fish species.
+- Obstacles.
+- Weather.
+- Tide.
+- Rewards.
+- Unlock requirements.
+- Completion conditions.
+
+Implement reliable collision detection.
+
+Prevent accidental duplication of coins and inventory items.
+
+Validate all purchases and rewards.
+
+Avoid putting API keys in frontend code.
+
+Do not require Gemini API calls for routine gameplay.
+
+The game must function even when the player is offline after the initial application has loaded, subject to normal browser storage limitations.
+
+---
+
+# 14. PLAYER SAVE SYSTEM
+
+Implement a reliable save system.
+
+Store:
+- Current level.
+- Completed levels.
+- Chapter progress.
+- Coins.
+- Experience.
+- Fishing equipment.
+- Boat ownership and upgrades.
+- Building ownership.
+- Building upgrades.
+- Fish journal.
+- Fish inventory.
+- Town development.
+- Ecosystem status.
+- Settings.
+
+Save automatically after important actions.
+
+Refreshing the page must not erase player progress.
+
+Start with a reliable local save implementation.
+
+Keep the architecture ready for optional Firebase Authentication and Firestore cloud saves later.
+
+Do not introduce login screens into the first playable version unless needed.
+
+---
+
+# 15. DEVELOPMENT AND BUILD ORDER
+
+Do not generate an enormous collection of decorative screens while leaving the gameplay unfinished.
+
+Follow these development milestones.
+
+PHASE 1: GAME FOUNDATION
+
+Build:
+- Main menu.
+- Original art direction.
+- Town map.
+- Player character.
+- Movement.
+- Building interactions.
+- Camera.
+- Basic save system.
+
+PHASE 2: COMPLETE INITIAL GAMEPLAY LOOP
+
+Implement:
+- House.
+- Bait-and-tackle shop.
+- Fishing rod purchase.
+- Boat dock.
+- Boat movement.
+- Fishing system.
+- Fish market.
+- Selling fish.
+- Coins and rewards.
+
+PHASE 3: COMPLETE LEVELS 1–10
+
+Make the first ten levels genuinely playable from beginning to end.
+
+Test all transitions.
+
+PHASE 4: CREATE THE FULL 100-LEVEL CAMPAIGN
+
+Populate every level with actual mission data, different activities, obstacles and rewards.
+
+No placeholder levels.
+
+PHASE 5: TOWN DEVELOPMENT
+
+Implement buildings, construction, expansion, upgrades and new locations.
+
+PHASE 6: ADVANCED MECHANICS
+
+Implement weather, tides, navigation obstacles, rare fish, advanced boats and environmental restoration.
+
+PHASE 7: VISUAL POLISH
+
+Improve:
+- Animations.
+- Environments.
+- Character designs.
+- Building details.
+- Water effects.
+- Lighting.
+- Audio.
+- Interface.
+
+PHASE 8: TESTING
+
+Verify the full game.
+
+Do not claim the campaign is complete if levels are only menu entries.
+
+If the entire game cannot be generated reliably in one pass, continue with staged implementation while preserving the shared codebase.
+
+Do not replace implemented systems with simplified mockups during later updates.
+
+---
+
+# 16. MANDATORY QUALITY CHECKS
+
+Verify:
+
+1. Exactly 100 levels exist.
+2. The initial game starts at level 1.
+3. Levels are sequentially connected.
+4. The player can move around the town.
+5. The tackle shop works.
+6. Fishing equipment can be purchased.
+7. Equipment affects gameplay.
+8. The player can board and control the boat.
+9. Fishing is interactive.
+10. Multiple fish species behave differently.
+11. Obstacles work.
+12. Fish can be sold.
+13. Market orders work.
+14. Coins are calculated correctly.
+15. Buildings can be upgraded.
+16. New locations can be unlocked.
+17. Town development is visually reflected.
+18. Level rewards work.
+19. Progress survives page refreshes.
+20. Desktop controls work.
+21. Mobile controls work.
+22. No important buttons are inactive.
+23. No level is permanently unwinnable.
+24. No critical runtime errors remain.
+
+Also test:
+- Starting a new game.
+- Continuing an existing game.
+- Purchasing an item.
+- Losing a fish.
+- Selling a fish.
+- Completing a mission.
+- Unlocking the next level.
+- Re-entering the game after refresh.
+
+---
+
+# 17. THE FINAL CREATIVE DIRECTION
+
+This is not a generic fishing simulator.
+
+It is not a basic farm game with fish.
+
+It is not a Township clone.
+
+It is a coastal town-building game where fishing is the main economic and adventure activity.
+
+The player starts with a small house and a neglected harbor.
+
+They purchase fishing equipment, board their boat, discover new waters, catch fish, sell their catches, complete community orders, expand buildings, restore infrastructure and unlock new regions.
+
+Every new chapter should introduce a meaningful new activity.
+
+Every level should have a reason to exist.
+
+The environment must visibly evolve.
+
+The player must feel that they are building something.
+
+The final level must demonstrate how far the town has progressed since the beginning.
+
+IMPORTANT FINAL INSTRUCTION:
+
+Start building the actual playable application.
+
+Do not respond with just a development plan.
+
+First implement the complete core gameplay loop and the first ten playable levels.
+
+At the same time, create the structured data definitions and all 100 unique campaign level configurations.
+
+Then continue implementing the remaining gameplay and campaign chapters in stages.
+
+Always preserve previous working features.
+
+Prioritize gameplay quality over the number of decorative screens.
+
+I want a coherent, professional-quality original game that can eventually be expanded into a commercial mobile game.

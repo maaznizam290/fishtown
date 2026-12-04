@@ -1,0 +1,183 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    touch-action: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(-24px) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(320px) rotate(540deg);
+    opacity: 0;
+  }
+}
+
+.confetti-piece {
+  animation: confetti-fall 2.6s cubic-bezier(0.2, 0.6, 0.3, 1) infinite;
+}
+
+@keyframes ft-cloud-drift {
+  0% {
+    transform: translate3d(-12%, 0, 0);
+  }
+  100% {
+    transform: translate3d(112%, 0, 0);
+  }
+}
+
+@keyframes ft-boat-bob {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-2deg);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0) rotate(2.5deg);
+  }
+}
+
+@keyframes ft-wave-slide {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(-24px, 3px, 0);
+  }
+}
+
+@keyframes ft-fish-jump {
+  0%, 72%, 100% {
+    transform: translate3d(0, 26px, 0) rotate(-20deg) scale(0.85);
+    opacity: 0;
+  }
+  80% {
+    opacity: 1;
+  }
+  86% {
+    transform: translate3d(14px, -38px, 0) rotate(12deg) scale(1);
+    opacity: 1;
+  }
+  94% {
+    transform: translate3d(28px, 24px, 0) rotate(55deg) scale(0.85);
+    opacity: 0;
+  }
+}
+
+@keyframes ft-seagull-glide {
+  0% {
+    transform: translate3d(-10vw, 6px, 0);
+    opacity: 0;
+  }
+  12%, 88% {
+    opacity: 0.92;
+  }
+  50% {
+    transform: translate3d(46vw, -12px, 0);
+  }
+  100% {
+    transform: translate3d(105vw, 4px, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes ft-lighthouse-sweep {
+  0%, 100% {
+    transform: rotate(-16deg);
+    opacity: 0.25;
+  }
+  50% {
+    transform: rotate(16deg);
+    opacity: 0.55;
+  }
+}
+
+@keyframes ft-flag-wave {
+  0%, 100% {
+    transform: skewY(0deg) scaleX(1);
+  }
+  50% {
+    transform: skewY(6deg) scaleX(0.92);
+  }
+}
+
+@keyframes ft-logo-pop {
+  0% {
+    transform: scale(0.84) translate3d(0, 18px, 0);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+.ft-cloud-slow {
+  animation: ft-cloud-drift 48s linear infinite;
+}
+.ft-cloud-med {
+  animation: ft-cloud-drift 34s linear infinite;
+}
+.ft-boat-bob {
+  animation: ft-boat-bob 3.6s ease-in-out infinite;
+}
+.ft-wave-slide {
+  animation: ft-wave-slide 5.4s ease-in-out infinite;
+}
+.ft-fish-jump {
+  animation: ft-fish-jump 6.5s ease-in-out infinite;
+}
+.ft-seagull {
+  animation: ft-seagull-glide 24s linear infinite;
+}
+.ft-lighthouse-beam {
+  transform-origin: left center;
+  animation: ft-lighthouse-sweep 6s ease-in-out infinite;
+}
+.ft-flag-wave {
+  transform-origin: left center;
+  animation: ft-flag-wave 1.8s ease-in-out infinite;
+}
+.ft-logo-pop {
+  animation: ft-logo-pop 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ft-cloud-slow,
+  .ft-cloud-med,
+  .ft-boat-bob,
+  .ft-wave-slide,
+  .ft-fish-jump,
+  .ft-seagull,
+  .ft-lighthouse-beam,
+  .ft-flag-wave,
+  .ft-logo-pop {
+    animation: none !important;
+  }
+}
+
